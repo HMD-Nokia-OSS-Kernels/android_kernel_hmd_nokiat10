@@ -1,0 +1,23 @@
+#ifndef _OEM_FASTBOOTCMD_H_
+#define _OEM_FASTBOOTCMD_H_
+
+enum MODE_FASTBOOT {
+    MODE_FASTBOOT_BASIC = 0,
+    MODE_FASTBOOT_FLASH,
+    MODE_FASTBOOT_REPAIR,
+    MODE_FASTBOOT_SIMLOCK,
+    MODE_FASTBOOT_FACTORY,
+    MODE_FASTBOOT_NUM,
+};
+
+#define AUTH_DATA_LEN 344
+#define SW_PUB_KEY_LEN 392
+#define UPLOADE_SIZE 512
+
+void oem_fastboot_register_commands(void);
+
+
+#endif /* !_OEM_FASTBOOTCMD_H_ */
+
+
+
